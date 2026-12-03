@@ -16,11 +16,10 @@
 
     1. create project
     2. enable google sheets api
-    3. give the readonly permissions (third page)
-    4. configure credentials in desktop app mode
-    5. download credentials
-    6. set the credentials client to external and set test mode
-    7. set the approved user email (gmail)
+    3. configure credentials in desktop app mode (remember to give the readonly permissions (third page))
+    4. download credentials
+    5. set the credentials client to external and set test mode
+    6. set the approved user email (gmail)
 
 **to run**
 
